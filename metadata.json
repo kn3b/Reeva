@@ -1,0 +1,9 @@
+{
+  "name": "Reeva Social",
+  "description": "Advanced social media super app with AI-powered content creation, professional post management, and immersive story systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
